@@ -51,12 +51,11 @@ MonoBehaviour:
     explosionPrefab: {fileID: 8968486364681163996, guid: 05c754e3d4f9fd349ac1def58d17670f,
       type: 3}
     scoreValue: 10
-  bonusAmount: 0.5
-  bombChance: 2
+  bombDelay: 0.75
+  bombSelfDelay: 0.25
+  bombRadius: 2
   dropHeight: 1
-  gemSpeed: 7
-  scoreSpeed: 5
+  gemSpeed: 0.05
+  scoreSpeed: 1
   width: 7
   height: 7
-  rowsSize: 7
-  colsSize: 7
