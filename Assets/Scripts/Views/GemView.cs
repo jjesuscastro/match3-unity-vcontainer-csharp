@@ -23,7 +23,7 @@ namespace Views {
         }
 
         private async UniTask FallDelay() {
-            float randomDelay = Random.Range(0.05f, 0.5f);
+            float randomDelay = 1 * this.gem.Position.y / 100f;
             await UniTask.WaitForSeconds(randomDelay);
             this.isFalling = true;
         }

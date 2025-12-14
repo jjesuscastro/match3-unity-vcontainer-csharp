@@ -13,7 +13,7 @@ namespace ScriptableObjects {
         public float bombDelay = 0.1f;
         public float bombSelfDelay = 0.05f;
         public int bombRadius = 1;
-        public int dropHeight = 1;
+        public float dropHeight = 1;
         public float gemSpeed = 0.1f;
         public float scoreSpeed = 5;
         public int width;
