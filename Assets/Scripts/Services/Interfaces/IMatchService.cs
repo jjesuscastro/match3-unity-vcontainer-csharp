@@ -7,7 +7,6 @@ namespace Services.Interfaces {
         List<Gem> CurrentMatches { get; }
         bool MatchesAt(Vector2Int positionToCheck, GemType gemTypeToCheck);
         void FindAllMatches();
-        void CheckForBombs();
         void MarkBombArea(Vector2Int bombPosition, int blastSize);
     }
 }

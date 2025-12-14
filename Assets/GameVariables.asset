@@ -14,15 +14,43 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   bgTilePrefabs: {fileID: 2914066502361773997, guid: 3f39182b81f944a4d93213431acb41c3,
     type: 3}
-  bombPrefab: {fileID: 5652386976359944012, guid: aa0291e650b382941875040db9e8a232,
-    type: 3}
   gemsPrefabs:
-  - {fileID: 3808538059049426536, guid: 724e93e48c6cc0b4ab3d44e5ea34f2ec, type: 3}
-  - {fileID: 4490600519223577409, guid: 784323496d719684cb6201b200b95864, type: 3}
-  - {fileID: 6213027626580313688, guid: 473855e3d0d3c8143836b678c9a1b8b5, type: 3}
-  - {fileID: 1845825807271331471, guid: 91ba2370328500d4db689dad894b1602, type: 3}
-  - {fileID: 745607475630438949, guid: 93bd623174244c047af9ce43cc254c32, type: 3}
-  destroyEffectPrefabs: []
+  - type: 0
+    gemPrefab: {fileID: 3808538059049426536, guid: 724e93e48c6cc0b4ab3d44e5ea34f2ec,
+      type: 3}
+    explosionPrefab: {fileID: 8904178830182364799, guid: d794be08823edd34da1790efd1739074,
+      type: 3}
+    scoreValue: 10
+  - type: 1
+    gemPrefab: {fileID: 4490600519223577409, guid: 784323496d719684cb6201b200b95864,
+      type: 3}
+    explosionPrefab: {fileID: 4157327684024108653, guid: e5bba4196a7d43441bf62bd125171449,
+      type: 3}
+    scoreValue: 10
+  - type: 2
+    gemPrefab: {fileID: 6213027626580313688, guid: 473855e3d0d3c8143836b678c9a1b8b5,
+      type: 3}
+    explosionPrefab: {fileID: 5902279534240010874, guid: 072620c89288cc14e9872d103c2b2fbe,
+      type: 3}
+    scoreValue: 10
+  - type: 3
+    gemPrefab: {fileID: 1845825807271331471, guid: 91ba2370328500d4db689dad894b1602,
+      type: 3}
+    explosionPrefab: {fileID: 4897855320600288343, guid: 7fcedfb0407bb5d438de37da2d61df30,
+      type: 3}
+    scoreValue: 10
+  - type: 4
+    gemPrefab: {fileID: 745607475630438949, guid: 93bd623174244c047af9ce43cc254c32,
+      type: 3}
+    explosionPrefab: {fileID: 1865769399618337668, guid: 986dd822e2e6d4b45b2a054259f1241b,
+      type: 3}
+    scoreValue: 10
+  - type: 5
+    gemPrefab: {fileID: 5652386976359944012, guid: aa0291e650b382941875040db9e8a232,
+      type: 3}
+    explosionPrefab: {fileID: 8968486364681163996, guid: 05c754e3d4f9fd349ac1def58d17670f,
+      type: 3}
+    scoreValue: 10
   bonusAmount: 0.5
   bombChance: 2
   dropHeight: 1
