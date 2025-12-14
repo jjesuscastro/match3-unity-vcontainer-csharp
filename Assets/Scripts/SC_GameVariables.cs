@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
+//Done
 //This is basically just the settings, this can maybe be a ScriptableObject
 public class SC_GameVariables : MonoBehaviour
 {
