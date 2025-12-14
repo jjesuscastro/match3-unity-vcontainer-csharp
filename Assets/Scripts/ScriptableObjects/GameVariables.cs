@@ -14,7 +14,7 @@ namespace ScriptableObjects {
         public float bonusAmount = 0.5f;
         public float bombChance = 2f;
         public int dropHeight = 1;
-        public float gemSpeed = 7;
+        public float gemSpeed = 0.1f;
         public float scoreSpeed = 5;
         public int width;
         public int height;

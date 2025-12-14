@@ -19,13 +19,13 @@ MonoBehaviour:
   gemsPrefabs:
   - {fileID: 3808538059049426536, guid: 724e93e48c6cc0b4ab3d44e5ea34f2ec, type: 3}
   - {fileID: 4490600519223577409, guid: 784323496d719684cb6201b200b95864, type: 3}
-  - {fileID: 745607475630438949, guid: 93bd623174244c047af9ce43cc254c32, type: 3}
   - {fileID: 6213027626580313688, guid: 473855e3d0d3c8143836b678c9a1b8b5, type: 3}
   - {fileID: 1845825807271331471, guid: 91ba2370328500d4db689dad894b1602, type: 3}
+  - {fileID: 745607475630438949, guid: 93bd623174244c047af9ce43cc254c32, type: 3}
   destroyEffectPrefabs: []
   bonusAmount: 0.5
   bombChance: 2
-  dropHeight: 0
+  dropHeight: 1
   gemSpeed: 7
   scoreSpeed: 5
   width: 7

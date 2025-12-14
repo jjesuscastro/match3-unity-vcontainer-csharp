@@ -18,9 +18,7 @@ namespace Services
 
         public void Start()
         {
-            Debug.Log("Level Entry Point");
             this.gameBoardService.Setup();
-            
         }
     }
 }
