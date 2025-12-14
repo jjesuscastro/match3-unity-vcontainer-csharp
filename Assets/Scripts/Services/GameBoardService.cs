@@ -105,6 +105,8 @@ namespace Services {
                 }
                 nullCounter = 0;
             }
+
+            await FillBoard();
         }
 
         public async UniTask FillBoard() {
