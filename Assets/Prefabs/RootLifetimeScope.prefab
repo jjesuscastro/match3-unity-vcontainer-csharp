@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5754733557323264208}
   - component: {fileID: 7273189601935488900}
+  - component: {fileID: 5589707646945116404}
   m_Layer: 0
   m_Name: RootLifetimeScope
   m_TagString: Untagged
@@ -48,3 +49,15 @@ MonoBehaviour:
     TypeName: 
   autoRun: 1
   autoInjectGameObjects: []
+--- !u!114 &5589707646945116404
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8304424163596944933}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51137073af0548959f4e16ceffc344b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
