@@ -289,7 +289,6 @@ namespace Services {
             }
         }
         
-        #region Utils
         private void RemovePresenterFor(GemView gemView) {
             if (gemView is null) {
                 return;
@@ -298,7 +297,6 @@ namespace Services {
             GemPresenter presenter = this.gemPresenters.FirstOrDefault(p => p.GemView == gemView);
             this.gemPresenters.Remove(presenter);
         }
-        #endregion
 
         public void Dispose() {
             this.objectPool.Clear();
