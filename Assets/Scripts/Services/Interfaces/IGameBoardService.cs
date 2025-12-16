@@ -1,7 +1,5 @@
 using Cysharp.Threading.Tasks;
-using Enums;
 using UnityEngine;
-using Views;
 
 namespace Services.Interfaces {
     public interface IGameBoardService {

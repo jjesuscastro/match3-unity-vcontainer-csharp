@@ -13,7 +13,6 @@ using Utils;
 using VContainer.Unity;
 using Views;
 using Object = UnityEngine.Object;
-using Random = UnityEngine.Random;
 
 namespace Services {
     public class GameBoardService : IGameBoardService, ITickable, IDisposable {

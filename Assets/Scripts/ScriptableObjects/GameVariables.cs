@@ -1,9 +1,5 @@
-using System;
-using System.Collections.Generic;
-using Enums;
 using Structs;
 using UnityEngine;
-using Views;
 
 namespace ScriptableObjects {
     [CreateAssetMenu(fileName = "GameVariables", menuName = "Game Variables")]

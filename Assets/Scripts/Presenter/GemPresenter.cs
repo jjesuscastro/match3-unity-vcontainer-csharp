@@ -1,13 +1,11 @@
 using Services;
-using UnityEngine;
 using Utils;
-using VContainer.Unity;
 using Views;
 
 namespace Presenter {
     public class GemPresenter {
-        private Gem gem;
-        private GemView gemView;
+        private readonly Gem gem;
+        private readonly GemView gemView;
         
         public Gem Gem => this.gem;
         public GemView GemView => this.gemView;

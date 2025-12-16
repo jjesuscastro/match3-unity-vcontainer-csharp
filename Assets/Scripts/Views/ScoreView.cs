@@ -1,12 +1,11 @@
-using System;
 using TMPro;
 using UnityEngine;
 
 namespace Views {
     public class ScoreView : MonoBehaviour {
         private TextMeshProUGUI scoreText;
-        private float displayScore = 0;
-        private int actualScore = 0;
+        private float displayScore;
+        private int actualScore;
         
         private void Awake() {
             this.scoreText = GetComponentInChildren<TextMeshProUGUI>();

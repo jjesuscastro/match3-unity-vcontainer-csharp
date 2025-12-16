@@ -4,15 +4,15 @@ using UnityEngine;
 
 namespace Services {
     public class Gem {
-        private GemType type;
+        private readonly GemType type;
         private Vector2Int position;
         public GemType Type => this.type;
         public Vector2Int Position => this.position;
         
-        private int scoreValue;
+        private readonly int scoreValue;
         public int ScoreValue => this.scoreValue;
         
-        private GemType colorType;
+        private readonly GemType colorType;
         public GemType MatchColor => this.type == GemType.Bomb ? this.colorType : this.type;
         
         public Gem(GemType type, Vector2Int position, GemTypeValues gemValue, GemType? colorType = null) {
