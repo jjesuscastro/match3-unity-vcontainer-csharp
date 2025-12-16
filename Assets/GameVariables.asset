@@ -53,7 +53,7 @@ MonoBehaviour:
     scoreValue: 10
   width: 7
   height: 7
-  bombDelay: 1
+  bombDelay: 2
   bombSelfDelay: 1
   bombRadius: 2
   dropHeight: 2

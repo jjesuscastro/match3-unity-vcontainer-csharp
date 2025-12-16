@@ -42,67 +42,98 @@ namespace Services
             Func<Vector2Int, Gem> getGemAt,
             Func<Vector2Int, UniTask> destroyAtAsync,
             int radius,
-            float bombDelaySeconds,
-            float bombSelfDelaySeconds)
+            float bombDelaySeconds)
         {
             if (initialBombs == null || initialBombs.Count == 0)
                 return;
 
-            Queue<Vector2Int> queue = new Queue<Vector2Int>(initialBombs);
-            HashSet<Vector2Int> processed = new HashSet<Vector2Int>();
+            int waveDelayMs = Mathf.Max(0, Mathf.RoundToInt(bombDelaySeconds * 1000f));
 
-            while (queue.Count > 0)
-            {
-                Vector2Int bombPos = queue.Dequeue();
-                if (processed.Contains(bombPos))
-                    continue;
+            HashSet<Vector2Int> processedBombs = new HashSet<Vector2Int>();
 
-                if (!inBounds(bombPos))
-                    continue;
-
-                Gem bomb = getGemAt(bombPos);
-                if (bomb is not { Type: GemType.Bomb })
-                    continue;
-
-                processed.Add(bombPos);
-
-                int ringDelayMs = Mathf.RoundToInt(bombDelaySeconds * 1000f);
-
-                for (int dist = 1; dist <= radius; dist++)
+            Queue<Vector2Int> waveQueue = new Queue<Vector2Int>(
+                initialBombs.Where(p =>
                 {
-                    if (ringDelayMs > 0)
-                        await UniTask.Delay(ringDelayMs);
+                    if (!inBounds(p)) return false;
+                    Gem g = getGemAt(p);
+                    return g is { Type: GemType.Bomb };
+                })
+            );
 
-                    foreach (Vector2Int n in DiamondRing(bombPos, dist))
+            while (waveQueue.Count > 0)
+            {
+                // current wave (per bomb)
+                List<Vector2Int> waveBombs = new List<Vector2Int>();
+                while (waveQueue.Count > 0)
+                {
+                    Vector2Int b = waveQueue.Dequeue();
+                    if (processedBombs.Contains(b))
+                        continue;
+
+                    if (!inBounds(b))
+                        continue;
+
+                    Gem g = getGemAt(b);
+                    if (g is not { Type: GemType.Bomb })
+                        continue;
+
+                    processedBombs.Add(b);
+                    waveBombs.Add(b);
+                }
+
+                if (waveBombs.Count == 0)
+                    continue;
+
+                // delay once per wave
+                if (waveDelayMs > 0)
+                    await UniTask.Delay(waveDelayMs);
+
+                HashSet<Vector2Int> nextWaveBombs = new HashSet<Vector2Int>();
+                HashSet<Vector2Int> toDestroyNow = new HashSet<Vector2Int>();
+
+                for (int i = 0; i < waveBombs.Count; i++)
+                {
+                    Vector2Int bombPos = waveBombs[i];
+
+                    // destroy self when it detonates
+                    toDestroyNow.Add(bombPos);
+
+                    foreach (Vector2Int p in DiamondAreaInclusive(bombPos, radius))
                     {
-                        if (!inBounds(n))
+                        if (!inBounds(p))
                             continue;
 
-                        Gem g = getGemAt(n);
-                        if (g == null)
+                        if (p == bombPos)
                             continue;
 
-                        if (g.Type == GemType.Bomb)
+                        Gem cellGem = getGemAt(p);
+                        if (cellGem == null)
+                            continue;
+
+                        if (cellGem.Type == GemType.Bomb)
                         {
-                            if (!processed.Contains(n))
-                                queue.Enqueue(n);
+                            // bombs in range are NOT destroyed now. triggered to explode in a later wave.
+                            if (!processedBombs.Contains(p))
+                                nextWaveBombs.Add(p);
+
                             continue;
                         }
 
-                        await destroyAtAsync(n);
+                        // Non-bomb gem gets destroyed by this bomb
+                        toDestroyNow.Add(p);
                     }
                 }
 
-                int selfDelayMs = Mathf.Max(0, Mathf.RoundToInt(bombSelfDelaySeconds * 1000f));
-                if (selfDelayMs > 0)
-                    await UniTask.Delay(selfDelayMs);
+                // Destroy everything for this wave (non-bombs in range + the detonating bombs themselves)
+                foreach (Vector2Int p in toDestroyNow)
+                    await destroyAtAsync(p);
 
-                Gem stillBomb = getGemAt(bombPos);
-                if (stillBomb is { Type: GemType.Bomb })
-                    await destroyAtAsync(bombPos);
+                // Schedule the next wave (triggered bombs)
+                foreach (Vector2Int b in nextWaveBombs)
+                    waveQueue.Enqueue(b);
             }
         }
-        
+
         private static IEnumerable<Vector2Int> DiamondRing(Vector2Int center, int distance)
         {
             for (int distanceX = -distance; distanceX <= distance; distanceX++)
@@ -117,6 +148,17 @@ namespace Services
                     yield return new Vector2Int(center.x + distanceX, center.y + distanceY);
                     yield return new Vector2Int(center.x + distanceX, center.y - distanceY);
                 }
+            }
+        }
+
+        private static IEnumerable<Vector2Int> DiamondAreaInclusive(Vector2Int center, int radius)
+        {
+            yield return center;
+
+            for (int dist = 1; dist <= radius; dist++)
+            {
+                foreach (Vector2Int pivot in DiamondRing(center, dist))
+                    yield return pivot;
             }
         }
     }
