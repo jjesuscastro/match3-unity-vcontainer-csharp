@@ -9,6 +9,9 @@ namespace Scopes {
         {
             builder.RegisterComponentInHierarchy<InputService>()
                 .As<IInputService>();
+
+            builder.Register<IAudioService, AudioService>(Lifetime.Scoped)
+                .AsImplementedInterfaces();
         }
     }
 }

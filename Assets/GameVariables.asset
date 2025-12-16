@@ -59,6 +59,8 @@ MonoBehaviour:
     scoreValue: 10
   width: 7
   height: 7
+  matchSfx: {fileID: 8300000, guid: 5eee8c96923a90d4a88dcd7369fcbc1a, type: 3}
+  bombExplodeSfx: {fileID: 8300000, guid: 9dcc9b1297952c446a5571fdb2fb7a2f, type: 3}
   bombDelay: 2
   bombRadius: 2
   dropHeight: 2

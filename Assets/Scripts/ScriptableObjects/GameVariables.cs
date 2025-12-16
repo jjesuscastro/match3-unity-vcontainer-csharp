@@ -7,9 +7,15 @@ namespace ScriptableObjects {
         [Header("Prefabs")]
         public GameObject bgTilePrefabs;
         public GemTypeValues[] gemsPrefabs;
+        
         [Header("Board Setup")]
         public int width;
         public int height;
+
+        [Header("Audio")]
+        public AudioClip matchSfx;
+
+        public AudioClip bombExplodeSfx;
 
         [Header("Bomb")]
         [Tooltip("How long before the gems around the bomb explode")]

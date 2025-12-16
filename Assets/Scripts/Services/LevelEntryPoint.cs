@@ -1,3 +1,4 @@
+using Presenter;
 using Services.Interfaces;
 using UnityEngine;
 using VContainer.Unity;
@@ -10,12 +11,14 @@ namespace Services
         private readonly IObjectPool<GemView> gemViewPool;
         private readonly IGameBoardService gameBoardService;
         private readonly IInputService inputService;
+        private readonly AudioPresenter audioPresenter;
         
-        public LevelEntryPoint(IObjectPool<GemView> gemViewPool, IGameBoardService gameBoardService, IInputService inputService)
+        public LevelEntryPoint(IObjectPool<GemView> gemViewPool, IGameBoardService gameBoardService, IInputService inputService, AudioPresenter audioPresenter)
         {
             this.gemViewPool = gemViewPool;
             this.gameBoardService = gameBoardService;
             this.inputService = inputService;
+            this.audioPresenter = audioPresenter;
         }
 
         public void Start()

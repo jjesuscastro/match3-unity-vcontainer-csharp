@@ -35,6 +35,8 @@ namespace Scopes
             
             builder.Register<IBombService, BombService>(Lifetime.Scoped);
             
+            builder.Register<AudioPresenter>(Lifetime.Scoped);
+            
             builder.Register<ScorePresenter>(Lifetime.Scoped);
             builder.Register<IGameBoardService, GameBoardService>(Lifetime.Scoped).AsImplementedInterfaces();
             
