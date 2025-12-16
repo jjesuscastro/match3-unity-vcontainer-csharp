@@ -40,6 +40,21 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 21300000, guid: d1c82e015b38d4448bc1ba5e3eff90fa,
         type: 3}
+    - target: {fileID: 7667143225876670884, guid: 724e93e48c6cc0b4ab3d44e5ea34f2ec,
+        type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7667143225876670884, guid: 724e93e48c6cc0b4ab3d44e5ea34f2ec,
+        type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7667143225876670884, guid: 724e93e48c6cc0b4ab3d44e5ea34f2ec,
+        type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7667143225876670885, guid: 724e93e48c6cc0b4ab3d44e5ea34f2ec,
         type: 3}
       propertyPath: type
@@ -139,3 +154,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7645dd1d371740729311dd834ab649f3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  spawnScaleFrom: 0
+  spawnScaleDuration: 0.12
