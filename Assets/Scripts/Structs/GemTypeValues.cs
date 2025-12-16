@@ -9,6 +9,7 @@ namespace Structs {
         public GemType type;
         public GemView gemPrefab;
         public GameObject explosionPrefab;
+        public Sprite gemSprite;
         public int scoreValue;
     }
 }
