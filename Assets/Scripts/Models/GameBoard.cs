@@ -16,8 +16,7 @@ namespace Services {
         }
         
         public Gem GetGemAt(Vector2Int pos) {
-            Gem gameObject = this.gemsGrid[pos.x, pos.y];
-            return gameObject;
+            return this.gemsGrid[pos.x, pos.y];
         }
 
         public void SetGemAt(Vector2Int pos, Gem gameObject) {

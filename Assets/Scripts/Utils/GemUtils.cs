@@ -1,5 +1,8 @@
 using Enums;
+using Models.Interfaces;
+using Services;
 using Structs;
+using UnityEngine;
 
 namespace Utils {
     public static class GemUtils {
@@ -9,6 +12,10 @@ namespace Utils {
             }
 
             return default;
+        }
+
+        public static bool IsInBounds(Vector2Int position, IGameBoard gameBoard) {
+            return position.x >= 0 && position.x < gameBoard.Width && position.y >= 0 && position.y < gameBoard.Height;
         }
     }
 }

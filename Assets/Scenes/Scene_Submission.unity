@@ -183,7 +183,10 @@ Transform:
   m_LocalPosition: {x: 2.36, y: 7.7, z: 0}
   m_LocalScale: {x: 3.09, y: 3.09, z: 3.09}
   m_ConstrainProportionsScale: 1
-  m_Children: []
+  m_Children:
+  - {fileID: 638697049}
+  - {fileID: 544543388}
+  - {fileID: 1136728301}
   m_Father: {fileID: 1879498210}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &96423353
@@ -356,6 +359,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 3199143}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &299575752
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 299575753}
+  m_Layer: 0
+  m_Name: TileBGHolder
+  m_TagString: UnityObject
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &299575753
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 299575752}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1879498210}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -474,11 +508,11 @@ Transform:
   m_GameObject: {fileID: 544543387}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 3, y: 3, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 0.20711978, y: -1.5210356, z: 0}
+  m_LocalScale: {x: 0.3236246, y: 0.3236246, z: 0.3236246}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1879498210}
+  m_Father: {fileID: 96423352}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &544543389
 SpriteRenderer:
@@ -558,11 +592,11 @@ Transform:
   m_GameObject: {fileID: 638697048}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 3, y: 3, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 0.20711978, y: -1.5210356, z: 0}
+  m_LocalScale: {x: 0.3236246, y: 0.3236246, z: 0.3236246}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1879498210}
+  m_Father: {fileID: 96423352}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &638697050
 SpriteRenderer:
@@ -915,11 +949,11 @@ Transform:
   m_GameObject: {fileID: 1136728300}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 3, y: 3, z: 0}
-  m_LocalScale: {x: 1.21, y: 1.21, z: 1.21}
+  m_LocalPosition: {x: 0.20711978, y: -1.5210356, z: 0}
+  m_LocalScale: {x: 0.3915858, y: 0.3915858, z: 0.3915858}
   m_ConstrainProportionsScale: 1
   m_Children: []
-  m_Father: {fileID: 1879498210}
+  m_Father: {fileID: 96423352}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1136728302
 SpriteRenderer:
@@ -1099,12 +1133,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1740955908}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1879498210}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1879498208
 GameObject:
@@ -1136,9 +1170,8 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 96423352}
-  - {fileID: 638697049}
-  - {fileID: 544543388}
-  - {fileID: 1136728301}
+  - {fileID: 299575753}
+  - {fileID: 1740955909}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2056718315
@@ -1176,6 +1209,7 @@ MonoBehaviour:
   autoInjectGameObjects: []
   gameVariables: {fileID: 11400000, guid: edd9a973e745f4f41bce834af2c68d05, type: 2}
   gemsHolder: {fileID: 1740955909}
+  backgroundHolder: {fileID: 299575753}
 --- !u!4 &2056718317
 Transform:
   m_ObjectHideFlags: 0
@@ -1197,7 +1231,6 @@ SceneRoots:
   m_Roots:
   - {fileID: 519420032}
   - {fileID: 1879498210}
-  - {fileID: 1740955909}
   - {fileID: 1450061022}
   - {fileID: 3199143}
   - {fileID: 2056718317}

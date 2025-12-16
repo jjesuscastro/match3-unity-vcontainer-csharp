@@ -14,7 +14,6 @@ namespace ScriptableObjects {
 
         [Header("Audio")]
         public AudioClip matchSfx;
-
         public AudioClip bombExplodeSfx;
 
         [Header("Bomb")]
