@@ -2,7 +2,6 @@ using System.Collections.Generic;
 using Cysharp.Threading.Tasks;
 using UnityEngine;
 using Enums;
-using Structs;
 
 namespace Services.Interfaces {
     public interface IMatchService {

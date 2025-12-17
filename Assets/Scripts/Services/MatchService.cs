@@ -4,7 +4,6 @@ using Cysharp.Threading.Tasks;
 using Enums;
 using Models.Interfaces;
 using Services.Interfaces;
-using Structs;
 using UnityEngine;
 
 namespace Services {
