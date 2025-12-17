@@ -28,5 +28,10 @@ namespace ScriptableObjects {
         
         [Header("Score")]
         public float scoreSpeed = 5;
+
+        [Header("Delays")]
+        public int cascadeDelayMs = 150;
+        public int swapDelayMs = 600;
+        public int fillBoardDelayMs = 250;
     }
 }

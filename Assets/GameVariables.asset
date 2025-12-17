@@ -63,6 +63,9 @@ MonoBehaviour:
   bombExplodeSfx: {fileID: 8300000, guid: 9dcc9b1297952c446a5571fdb2fb7a2f, type: 3}
   bombDelay: 2
   bombRadius: 2
-  dropHeight: 2
-  gemSpeed: 4
+  dropHeight: 3
+  gemSpeed: 5
   scoreSpeed: 3
+  cascadeDelayMs: 150
+  swapDelayMs: 600
+  fillBoardDelayMs: 500
