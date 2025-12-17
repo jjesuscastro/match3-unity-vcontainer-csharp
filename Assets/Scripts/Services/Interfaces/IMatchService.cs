@@ -6,7 +6,7 @@ using Structs;
 
 namespace Services.Interfaces {
     public interface IMatchService {
-        List<Gem> CurrentMatches { get; }
+        HashSet<Gem> CurrentMatches { get; }
         UniTask<List<Vector2Int>> GetMatchPositionsAsync(List<Vector2Int> protectedPositions);
         bool MatchesAt(Vector2Int positionToCheck, GemType gemTypeToCheck);
         void FindAllMatches();

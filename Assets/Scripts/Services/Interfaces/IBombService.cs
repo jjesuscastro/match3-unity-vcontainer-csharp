@@ -14,7 +14,7 @@ namespace Services.Interfaces
         
         void SetLastSwap(Vector2Int from, Vector2Int to);
 
-        void DetectBombSpawnFromLastSwap(List<Gem> currentMatches);
+        void DetectBombSpawnFromLastSwap(HashSet<Gem> currentMatches);
         List<Vector2Int> ApplyPendingBombSpawns(Action<Vector2Int, GemType, bool> spawnGem);
         UniTask<List<Vector2Int>> GetInitialBombs(List<Vector2Int> protectedPositions, List<Vector2Int> bombCandidates);
         
