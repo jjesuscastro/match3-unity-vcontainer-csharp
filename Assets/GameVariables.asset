@@ -64,5 +64,5 @@ MonoBehaviour:
   bombDelay: 2
   bombRadius: 2
   dropHeight: 2
-  gemSpeed: 0.00625
+  gemSpeed: 4
   scoreSpeed: 3
