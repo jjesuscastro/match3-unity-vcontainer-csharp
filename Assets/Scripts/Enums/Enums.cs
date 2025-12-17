@@ -9,6 +9,7 @@ namespace Enums {
     }
 
     public enum GameState {
+        Setup,
         Wait,
         Move
     }
