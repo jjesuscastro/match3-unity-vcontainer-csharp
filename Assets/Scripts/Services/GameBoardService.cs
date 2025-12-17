@@ -225,6 +225,9 @@ namespace Services {
                     initialBombs,
                     DestroyAtAsync,
                     this.gameBoard);
+                
+                foreach (Vector2Int p in matchPositions.Distinct())
+                    await DestroyAtAsync(p);
 
                 await UniTask.Delay(600);
                 
