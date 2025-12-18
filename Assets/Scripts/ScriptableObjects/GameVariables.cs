@@ -4,6 +4,10 @@ using UnityEngine;
 namespace ScriptableObjects {
     [CreateAssetMenu(fileName = "GameVariables", menuName = "Game Variables")]
     public class GameVariables : ScriptableObject {
+        [Header("Debug")]
+        [Tooltip("Turns Gem switching on/off")]
+        public bool debugMode;
+        
         [Header("Prefabs")]
         public GameObject bgTilePrefabs;
         public GemTypeValues[] gemsPrefabs;
