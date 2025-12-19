@@ -296,8 +296,7 @@ namespace Services {
             if (initialBombs.Count > 0) {
                 await this.bombService.DetonateChainAsync(
                     initialBombs,
-                    DestroyAtAsync,
-                    this.gameBoard);
+                    DestroyAtAsync);
                 
                 foreach (Vector2Int p in matchPositions)
                     await DestroyAtAsync(p);
