@@ -24,7 +24,9 @@ namespace Services.Interfaces {
         /// <param name="gemTypeToCheck">
         /// Type of gem to check.
         /// </param>
-        /// <returns></returns>
+        /// <returns>
+        /// True if there are matches, false otherwise.
+        /// </returns>
         bool MatchesAt(Vector2Int positionToCheck, GemType gemTypeToCheck);
         void FindAllMatches();
     }

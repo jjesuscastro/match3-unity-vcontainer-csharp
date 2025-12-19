@@ -83,9 +83,9 @@ namespace Services
             if (currentMatches == null || !currentMatches.Contains(pivotGem))
                 return;
 
-            // Only create a bomb if the pivot is part of a straight 4+ line of the SAME color.
-            int longestLine = GetLongestMatchedLineThroughPivot(pivot, pivotGem.MatchColor);
-            if (longestLine < 4)
+            // Create a bomb if it's a 4+ line OR an L/T shape (both horizontal and vertical >= 3)
+            bool isEligibleForBomb = IsEligibleForBomb(pivot, pivotGem.MatchColor);
+            if (!isEligibleForBomb)
                 return;
 
             // Prevent duplicates for the same cell.
@@ -93,6 +93,24 @@ namespace Services
                 return;
 
             this.pendingBombSpawn = new BombSpawnRequest(pivot, pivotGem.MatchColor);
+        }
+        
+        private bool IsEligibleForBomb(Vector2Int pivot, GemType color) {
+            int horizontal = 1 + CountSameColorInDirection(pivot, Vector2Int.left, color)
+                               + CountSameColorInDirection(pivot, Vector2Int.right, color);
+
+            int vertical = 1 + CountSameColorInDirection(pivot, Vector2Int.up, color)
+                             + CountSameColorInDirection(pivot, Vector2Int.down, color);
+
+            // Straight line of 4 or more
+            if (horizontal >= 4 || vertical >= 4)
+                return true;
+
+            // L or T shape: both directions have at least a 3-match intersecting at this pivot
+            if (horizontal >= 3 && vertical >= 3)
+                return true;
+
+            return false;
         }
 
         public async UniTask DetonateChainAsync(
