@@ -21,35 +21,35 @@ MonoBehaviour:
       type: 3}
     explosionPrefab: {fileID: 8904178830182364799, guid: d794be08823edd34da1790efd1739074,
       type: 3}
-    gemSprite: {fileID: 21300000, guid: 6a4836de24a0c354f986c800d32b7c86, type: 3}
+    gemSprite: {fileID: 21300000, guid: 6a3acf8937cd92d4eb4469e32feca8e2, type: 3}
     scoreValue: 10
   - type: 1
     gemPrefab: {fileID: 4490600519223577409, guid: 784323496d719684cb6201b200b95864,
       type: 3}
     explosionPrefab: {fileID: 4157327684024108653, guid: e5bba4196a7d43441bf62bd125171449,
       type: 3}
-    gemSprite: {fileID: 21300000, guid: d184668e3ca69674d8a20a99d14eb1d2, type: 3}
+    gemSprite: {fileID: 21300000, guid: bff0b9bb53cb8c24c91b71670df77fe9, type: 3}
     scoreValue: 10
   - type: 2
     gemPrefab: {fileID: 6213027626580313688, guid: 473855e3d0d3c8143836b678c9a1b8b5,
       type: 3}
     explosionPrefab: {fileID: 5902279534240010874, guid: 072620c89288cc14e9872d103c2b2fbe,
       type: 3}
-    gemSprite: {fileID: 21300000, guid: 15913fd90bd479a45a568c3067a75c5d, type: 3}
+    gemSprite: {fileID: 21300000, guid: 1fd010a3adf6fdc4c8c496a601b792dc, type: 3}
     scoreValue: 10
   - type: 3
     gemPrefab: {fileID: 1845825807271331471, guid: 91ba2370328500d4db689dad894b1602,
       type: 3}
     explosionPrefab: {fileID: 4897855320600288343, guid: 7fcedfb0407bb5d438de37da2d61df30,
       type: 3}
-    gemSprite: {fileID: 21300000, guid: 6bb7c00a68de1634cbee8574d8499804, type: 3}
+    gemSprite: {fileID: 21300000, guid: 1a362ed5bdd3b784795df1dbbeae156f, type: 3}
     scoreValue: 10
   - type: 4
     gemPrefab: {fileID: 745607475630438949, guid: 93bd623174244c047af9ce43cc254c32,
       type: 3}
     explosionPrefab: {fileID: 1865769399618337668, guid: 986dd822e2e6d4b45b2a054259f1241b,
       type: 3}
-    gemSprite: {fileID: 21300000, guid: fa67839330996764683a123cb35a1ea8, type: 3}
+    gemSprite: {fileID: 21300000, guid: 7aa43fbe1f067fa4290f70f7daea61d1, type: 3}
     scoreValue: 10
   - type: 5
     gemPrefab: {fileID: 5652386976359944012, guid: aa0291e650b382941875040db9e8a232,
